@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Rabun Jauh & Dekat - E-Health Mata</title>
+ <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style_dark.css">
+</head>
+<body>
+ <header class="nav" role="banner">
+ <div class="wrap">
+ <a href="#" class="logo" aria-label="Eye Monitoring">
+ <img src="eye.png" alt="Eye Monitoring Logo" class="logo-img">
+ <div>
+ <div style="font-weight:700">Eye Monitoring</div>
+ <div style="font-size:12px;color:var(--muted)">Panduan & Edukasi Kesehatan Mata</div>
+ </div>
+ </a>
+ <div class="filters" role="toolbar" aria-label="Filter kategori" style="margin-left:auto">
+ <div class="chip" onclick="location.href='index.html'">Back</div>
+ </div>
+ </div>
+ </header>
+<main class="container">
+ <h1 style="text-align:center; color:#1677ff; margin-bottom:16px;">Rabun Jauh & Dekat</h1>
+ <p style="text-align:justify; color:#333;">
+ Rabun jauh dan rabun dekat adalah kondisi mata yang memengaruhi kemampuan melihat objek pada jarak tertentu. Rabun jauh membuat objek jauh terlihat kabur, sedangkan rabun dekat membuat objek dekat sulit terlihat jelas.
+ </p>
+ <h2 style="color:#0f5ac1; margin-top:24px;">Penyebab</h2>
+ <ul style="padding-left:20px; color:#444;">
+ <li>Rabun Jauh (Miopia): bola mata terlalu panjang atau kornea terlalu melengkung.</li>
+ <li>Rabun Dekat (Hipermetropia): bola mata terlalu pendek atau kornea terlalu datar.</li>
+ <li>Penuaan alami yang memengaruhi elastisitas lensa mata (Presbiopia).</li>
+ <li>Faktor genetik atau riwayat keluarga.</li>
+ <li>Penggunaan mata yang berlebihan untuk membaca atau menatap layar.</li>
+ </ul>
+ <h2 style="color:#0f5ac1; margin-top:24px;">Gejala</h2>
+ <ul style="padding-left:20px; color:#444;">
+ <li>Objek jauh terlihat kabur (rabun jauh).</li>
+ <li>Objek dekat terlihat kabur (rabun dekat).</li>
+ <li>Sakit kepala atau mata cepat lelah saat membaca atau menatap layar.</li>
+ <li>Menyipitkan mata untuk melihat jelas.</li>
+ <li>Kebutuhan kacamata atau lensa kontak untuk memperbaiki penglihatan.</li>
+ </ul>
+ <h2 style="color:#0f5ac1; margin-top:24px;">Pencegahan & Penanganan</h2>
+ <ul style="padding-left:20px; color:#444;">
+ <li>Gunakan kacamata atau lensa kontak sesuai resep dokter.</li>
+ <li>Periksa mata rutin ke dokter mata.</li>
+ <li>Istirahatkan mata saat bekerja di depan layar atau membaca.</li>
+ <li>Lakukan latihan mata atau fokus bergantian jarak dekat dan jauh.</li>
+ <li>Hindari cahaya terlalu silau atau terlalu redup saat membaca.</li>
+ </ul>
+ <div class="note" style="background:#fff3cd; border-left:4px solid #ffeeba; padding:12px 16px; border-radius:8px; color:#856404; margin-top:20px; text-align:center; font-size:14px;">
+ <strong>Catatan:</strong> Jika mengalami kesulitan penglihatan, segera konsultasikan ke dokter mata untuk pemeriksaan lebih lanjut dan resep kacamata/lensa kontak yang sesuai.
+ </div>
+</main>
+ <footer>
+ <div class="footer-content">
+ <p>© <span id="year"></span> Eye Monitoring. All rights reserved.</p>
+ </div>
+ </footer>
+ <script>
+ document.getElementById("year").textContent = new Date().getFullYear();
+ </script>
+</body>
+</html>

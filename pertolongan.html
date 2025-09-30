@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Pertolongan Pertama Mata - E-Health Mata</title>
+ <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style_dark.css">
+</head>
+<body>
+ <header class="nav" role="banner">
+ <div class="wrap">
+ <a href="#" class="logo" aria-label="Eye Monitoring">
+ <img src="eye.png" alt="Eye Monitoring Logo" class="logo-img">
+ <div>
+ <div style="font-weight:700">Eye Monitoring</div>
+ <div style="font-size:12px;color:var(--muted)">Panduan & Edukasi Kesehatan Mata</div>
+ </div>
+ </a>
+ <div class="filters" style="margin-left:auto">
+ <div class="chip" onclick="location.href='index.html'">Back</div>
+ </div>
+ </div>
+ </header>
+<main class="container">
+ <h1 style="text-align:center; color:#1677ff; margin-bottom:16px;">Pertolongan Pertama Mata</h1>
+ <p style="text-align:justify; color:#333;">
+ Dalam kondisi darurat atau iritasi ringan pada mata, pertolongan pertama dapat mencegah kerusakan lebih lanjut dan mengurangi risiko infeksi.
+ </p>
+ <h2 style="color:#0f5ac1; margin-top:24px;">Langkah Pertolongan Pertama</h2>
+ <ul style="padding-left:20px; color:#444;">
+ <li>Cuci tangan sebelum menyentuh mata.</li>
+ <li>Bilasi mata dengan air bersih jika terkena debu, kotoran, atau bahan kimia ringan.</li>
+ <li>Jangan mengucek mata saat iritasi terjadi.</li>
+ <li>Gunakan tetes mata steril bila mata kering atau merah.</li>
+ <li>Segera ke dokter mata jika ada luka, perdarahan, atau benda tajam di mata.</li>
+ </ul>
+ <div class="note" style="background:#fff3cd; border-left:4px solid #ffeeba; padding:12px 16px; border-radius:8px; color:#856404; margin-top:20px; text-align:center; font-size:14px;">
+ <strong>Catatan:</strong> Pertolongan pertama hanya untuk kondisi ringan. Masalah serius harus segera ditangani oleh dokter mata.
+ </div>
+</main>
+ <footer>
+ <div class="footer-content">
+ <p>© <span id="year"></span> Eye Monitoring. All rights reserved.</p>
+ </div>
+ </footer>
+<script>
+ document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

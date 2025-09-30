@@ -1,0 +1,75 @@
+:root{
+ --bg:#f6f9fb;
+ --card:#fff;
+ --accent:#1677ff;
+ --muted:#6b7280;
+ --maxw:1100px;
+ --radius:12px;
+ --shadow:0 10px 24px rgba(18,38,63,0.10);
+ font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+*{box-sizing:border-box}
+body{margin:0; background:var(--bg); color:#12203f; -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale; line-height:1.45}
+.nav{background:#fff; border-bottom:1px solid #eef2f6; position:sticky; top:0; z-index:40}
+.nav .wrap{max-width:var(--maxw); margin:0 auto; padding:14px 20px; display:flex; align-items:center; gap:20px; flex-wrap:wrap}
+.logo, .logo-img{display:flex; align-items:center; gap:10px; text-decoration:none; color:inherit}
+.logo .mark{width:40px; height:40px; border-radius:8px; background:linear-gradient(135deg,var(--accent),#00b4ff); display:inline-flex; align-items:center; justify-content:center; color:#fff; font-weight:700; box-shadow:var(--shadow)}
+.logo-img{height:40px; width:auto; border-radius:8px; box-shadow:var(--shadow)}
+.nav .links{margin-left:8px; display:flex; gap:12px; align-items:center; flex-wrap:wrap; justify-content:center}
+.nav a{color:var(--muted); text-decoration:none; padding:6px 10px; border-radius:8px}
+.nav a.active{color:var(--accent); font-weight:600}
+.nav .spacer{flex:1}
+.hero{max-width:var(--maxw); margin:26px auto; padding:22px}
+.hero .banner{background:linear-gradient(135deg,#ffffff,#eef6ff); border-radius:var(--radius); padding:24px; display:flex; gap:22px; align-items:center; box-shadow:var(--shadow)}
+.hero h1{margin:0; font-size:22px}
+.hero p{margin:6px 0 0; color:var(--muted)}
+.search{margin-top:14px; display:flex; gap:10px; align-items:center; flex-direction:row}
+.search input{flex:1; padding:12px 14px; border-radius:10px; border:1px solid #e6eef7; background:#fff; outline:none; font-size:15px}
+.search button{padding:10px 14px; border-radius:10px; border:none; background:var(--accent); color:#fff; cursor:pointer; box-shadow:0 6px 14px rgba(22,119,255,0.18)}
+.container{max-width:var(--maxw); margin:18px auto; padding:0 20px 60px}
+.grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:18px}
+.card{background:var(--card); border-radius:14px; padding:18px; box-shadow:var(--shadow); display:flex; gap:14px; align-items:flex-start; transition:transform .18s ease, box-shadow .18s ease; cursor: pointer;}
+.card:hover{transform:translateY(-6px); box-shadow:0 16px 30px rgba(18,38,63,0.14)}
+.thumb{width:64px; height:64px; border-radius:8px; flex-shrink:0; background:#f2f6fb; display:inline-grid; place-items:center; overflow:hidden; margin-bottom:0}
+.thumb img{width:100%; height:100%; object-fit:cover; display:block}
+.meta h3{margin:0; font-size:16px}
+.meta p{margin:6px 0 0; color:var(--muted); font-size:14px}
+.filters{display:flex; gap:10px; align-items:center; margin:12px 0 18px; flex-wrap:wrap}
+.chip{background:#fff; border:1px solid #e6eef7; padding:8px 12px; border-radius:999px; color:var(--muted); cursor:pointer; font-size:14px; transition:all .15s ease}
+.chip:hover{border-color:#c9defe; color:#2b3f67}
+.chip.active{background:var(--accent); color:#fff; border-color:transparent; box-shadow:0 8px 18px rgba(22,119,255,0.18)}
+footer{max-width:var(--maxw); margin:0 auto; padding:30px 20px; color:var(--muted); font-size:14px; text-align:center}
+@media (max-width:1024px){.hero h1{font-size:20px}; .hero p{font-size:14px}}
+@media (max-width:768px){.nav .wrap,.nav .links{justify-content:center}; .hero{padding:16px}; .hero .banner{padding:16px; text-align:center}; .grid{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}}
+@media (max-width:640px){.hero .banner{flex-direction:column; align-items:flex-start}}
+@media (max-width:480px){.hero .banner{flex-direction:column; align-items:center}; .search{flex-direction:column}; .search input,.search button{width:100%}; .grid{grid-template-columns:1fr}; .card{flex-direction:column; align-items:center; text-align:center}; .thumb{margin-bottom:10px}}
+
+/* Modern Buttons */
+.btn-modern {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 9999px;
+  font-weight: 600;
+  text-decoration: none;
+  color: #fff !important;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.btn-blue {
+  background: #2563eb;
+}
+.btn-blue:hover {
+  background: #1d4ed8;
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(37,99,235,0.5);
+}
+
+.btn-gradient {
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+}
+.btn-gradient:hover {
+  background: linear-gradient(135deg, #1d4ed8, #6d28d9);
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(124,58,237,0.5);
+}

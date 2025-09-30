@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Katarak - E-Health Mata</title>
+ <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style_dark.css">
+</head>
+<body>
+ <header class="nav" role="banner">
+ <div class="wrap">
+ <a href="#" class="logo" aria-label="Eye Monitoring">
+ <img src="eye.png" alt="Eye Monitoring Logo" class="logo-img">
+ <div>
+ <div style="font-weight:700">Eye Monitoring</div>
+ <div style="font-size:12px;color:var(--muted)">Panduan & Edukasi Kesehatan Mata</div>
+ </div>
+ </a>
+ <div class="filters" role="toolbar" aria-label="Filter kategori" style="margin-left:auto">
+ <div class="chip" onclick="location.href='index.html'">Back</div>
+ </div>
+ </div>
+ </header>
+<main class="container">
+ <h1 style="text-align:center; color:#1677ff; margin-bottom:16px;">Katarak (Cataract)</h1>
+ <p style="text-align:justify; color:#333;">
+ Katarak adalah kondisi di mana lensa mata menjadi keruh, sehingga mengganggu penglihatan. Kondisi ini biasanya berkembang perlahan dan dapat menyebabkan pandangan kabur atau redup.
+ </p>
+ <h2 style="color:#0f5ac1; margin-top:24px;">Penyebab</h2>
+ <ul style="padding-left:20px; color:#444;">
+ <li>Penuaan alami (umum pada usia di atas 50 tahun).</li>
+ <li>Trauma atau cedera pada mata.</li>
+ <li>Penyakit seperti diabetes atau hipertensi.</li>
+ <li>Penggunaan obat tertentu (misalnya kortikosteroid jangka panjang).</li>
+ <li>Paparan sinar UV yang berlebihan.</li>
+ </ul>
+ <h2 style="color:#0f5ac1; margin-top:24px;">Gejala</h2>
+ <ul style="padding-left:20px; color:#444;">
+ <li>Pandangan kabur, seperti melihat melalui kabut atau asap.</li>
+ <li>Mata terasa silau terutama di malam hari.</li>
+ <li>Warna terlihat pudar atau kekuningan.</li>
+ <li>Penglihatan ganda pada satu mata.</li>
+ <li>Sering mengganti resep kacamata karena perubahan penglihatan.</li>
+ </ul>
+ <h2 style="color:#0f5ac1; margin-top:24px;">Pencegahan & Penanganan</h2>
+ <ul style="padding-left:20px; color:#444;">
+ <li>Mengurangi paparan sinar matahari langsung dengan kacamata UV.</li>
+ <li>Mengelola penyakit kronis seperti diabetes dengan baik.</li>
+ <li>Menghindari merokok dan pola hidup tidak sehat.</li>
+ <li>Pemeriksaan mata rutin untuk deteksi dini.</li>
+ <li>Operasi katarak bila penglihatan sudah terganggu signifikan.</li>
+ </ul>
+ <div class="note" style="background:#fff3cd; border-left:4px solid #ffeeba; padding:12px 16px; border-radius:8px; color:#856404; margin-top:20px; text-align:center; font-size:14px;">
+ <strong>Catatan:</strong> Jika mengalami gejala katarak, segera konsultasikan ke dokter mata untuk pemeriksaan dan penanganan lebih lanjut.
+ </div>
+</main>
+ <footer>
+ <div class="footer-content">
+ <p>© <span id="year"></span> Eye Monitoring. All rights reserved.</p>
+ </div>
+ </footer>
+ <script>
+ document.getElementById("year").textContent = new Date().getFullYear();
+ </script>
+</body>
+</html>

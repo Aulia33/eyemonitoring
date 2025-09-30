@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+ <head>
+ <meta charset="utf-8" />
+ <meta name="viewport" content="width=device-width, initial-scale=1" />
+ <title>Eye Monitoring — Klinik Digital</title>
+ <meta name="description" content="Tampilan web modern untuk layanan klinik digital: cepat, responsif, dan menarik." />
+ <link rel="preconnect" href="https://fonts.googleapis.com" />
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+ <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+ <link rel="stylesheet" href="styles.css" />
+ <link rel="icon" href="data:," />
+     <link rel="stylesheet" href="style_dark.css">
+</head>
+ <body>
+ <a class="skip-link" href="#main">Lewati ke konten utama</a>
+ <header class="site-header">
+ <div class="container header-wrap">
+ <a class="brand" href="index.html" aria-label="Eye Monitoring beranda">
+ <img src="eye.png" alt="Eye Monitoring Logo" style="width:24px;height:24px;margin-right:8px;border-radius:4px" />
+ <span class="brand-name">Eye Monitoring</span>
+ </a>
+ <nav class="site-nav" aria-label="Navigasi utama">
+ <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Buka menu">
+ <span class="bar"></span>
+ <span class="bar"></span>
+ <span class="bar"></span>
+ </button>
+ <ul id="navMenu" class="nav-menu">
+ <li><a href="#layanan">Layanan</a></li>
+ <li><a href="#about">Tentang Kami</a></li>
+ <li><a href="#sosmed">Sosial Media</a></li>
+ </ul>
+ </nav>
+ <div class="header-actions">
+ <button id="themeToggle" class="button ghost" aria-pressed="false" aria-label="Ganti tema">
+ <span class="icon">🌙</span>
+ <span class="label">Tema</span>
+ </button>
+ <a href="login.php" class="button">Masuk</a>
+ <a href="register.php" class="button primary">Daftar</a>
+ </div>
+ </div>
+ </header>
+ <main id="main">
+ <section class="hero section">
+ <div class="container grid hero-grid">
+ <div class="hero-copy">
+ <p class="badge">Klinik Digital</p>
+ <h1>Selamat Datang di <span>Eye Monitoring</span></h1>
+ <p>Platform edukasi & deteksi dini kesehatan mata.</p>
+ <p>Jaga mata kamu tetap sehat, mulai dari sekarang.</p>
+ <p class="subtitle">Informasi di website ini bersifat edukatif dan tidak menggantikan konsultasi dengan dokter mata.</p>
+ <div class="actions">
+ <a href="#layanan" class="button primary">Jelajahi Layanan</a>
+ </div>
+ </div>
+ <div class="hero-media">
+ <div class="phone-mockup">
+ <div class="screen">
+ <div class="mock-brand">
+ <img src="eye.png" alt="Eye Monitoring" class="mock-logo" />
+ <div class="mock-name">Eye Monitoring</div>
+ </div>
+ </div>
+ <div class="notch"></div>
+ </div>
+ </div>
+ </div>
+ </section>
+ <section id="layanan" class="section">
+ <div class="container">
+ <h2 class="section-title">Layanan Unggulan</h2>
+ <p class="section-subtitle">Dirancang untuk mempermudah perjalanan kesehatan Anda</p>
+ <div class="grid cards reveal-group" id="features">
+ <article class="card reveal">
+ <div class="icon">💧</div>
+ <h3>Mata Kering</h3>
+ <p>Cara mengatasi dan mencegah mata kering.</p>
+ <a class="link" href="matakering.html" class="btn-modern btn-blue"><span class="btn-modern">Buka materi</span> →</a>
+ </article>
+ <article class="card reveal">
+ <div class="icon">👁️</div>
+ <h3>Katarak</h3>
+ <p>Gejala, penyebab, dan penanganan katarak.</p>
+ <a class="link" href="katarak.html" class="btn-modern btn-blue"><span class="btn-modern">Buka materi</span> →</a>
+ </article>
+ <article class="card reveal">
+ <div class="icon">🥦</div>
+ <h3>Nutrisi</h3>
+ <p>Makanan dan vitamin untuk kesehatan mata.</p>
+ <a class="link" href="nutrisi.html" class="btn-modern btn-blue"><span class="btn-modern">Buka materi</span> →</a>
+ </article>
+ <article class="card reveal">
+ <div class="icon">🎯</div>
+ <h3>Tes Buta Warna</h3>
+ <p>Periksa kemampuan membedakan warna (Ishihara).</p>
+ <a class="link" href="tesbuta.php" class="btn-modern btn-gradient"><span class="btn-modern">Mulai tes</span> →</a>
+ </article>
+ <article class="card reveal">
+ <div class="icon">🆘</div>
+ <h3>Pertolongan Pertama</h3>
+ <p>Langkah cepat saat terjadi masalah pada mata.</p>
+ <a class="link" href="pertolongan.html" class="btn-modern btn-blue"><span class="btn-modern">Buka panduan</span> →</a>
+ </article>
+ <article class="card reveal">
+ <div class="icon">💊</div>
+ <h3>Optik</h3>
+ <p>Cari apotek terdekat dan info obat.</p>
+ <a class="link" href="optik.html"><a href="optik.html" class="btn-modern">Lihat detail</a></a>
+ </article>
+ <article class="card reveal">
+ <div class="icon">👓</div>
+ <h3>Rabun</h3>
+ <p>Kenali rabun jauh/dekat dan langkah perawatannya.</p>
+ <a class="link" href="rabun.html" class="btn-modern btn-blue"><span class="btn-modern">Buka materi</span> →</a>
+ </article>
+ <article class="card reveal">
+ <div class="icon">🖥️</div>
+ <h3>Screen Time</h3>
+ <p>Tips menjaga mata saat menatap layar lama.</p>
+ <a class="link" href="screentime.html">Baca tips →</a>
+ </article>
+ </div>
+ </div>
+ </section>
+ <section id="about" class="about">
+ <div class="container">
+ <h2>Tentang Kami</h2>
+ <p>
+ Eye Monitoring hadir sebagai platform digital yang berfokus pada kesehatan mata. 
+ Kami menyediakan panduan, artikel edukatif, dan tes mandiri agar mudah dipahami semua kalangan.
+ Informasi di website ini bersifat edukatif dan tidak menggantikan konsultasi dengan dokter mata.
+ </p>
+ </div>
+ </section>
+ <section id="features" class="features">
+ <div class="container">
+ <h2>Kenapa Eye Monitoring?</h2>
+ <div class="cards">
+ <div class="card">
+ <div class="card-icon">👁️</div>
+ <h3>Edukasi Kesehatan</h3>
+ <p>Pahami cara menjaga kesehatan mata dengan mudah.</p>
+ </div>
+ <div class="card">
+ <div class="card-icon">🧪</div>
+ <h3>Tes Interaktif</h3>
+ <p>Lakukan tes buta warna & kesehatan mata secara online.</p>
+ </div>
+ <div class="card">
+ <div class="card-icon">💊</div>
+ <h3>Lokasi Optik</h3>
+ <p>Temukan apotek terdekat untuk kebutuhan kesehatanmu.</p>
+ </div>
+ </div>
+ </div>
+ </section>
+ <section id="sosmed" class="sosmed-section">
+ <div class="container">
+ <h2>Sosial Media</h2>
+ <div class="sosmed">
+ <a href="https://wa.me/6282133965622" target="_blank" class="sosmed-item circle" aria-label="WhatsApp">
+ <i class="fab fa-whatsapp wa"></i>
+ <span class="sr-only">WhatsApp</span>
+ </a>
+ <a href="https://www.instagram.com/saskiiidw/" target="_blank" class="sosmed-item circle" aria-label="Instagram">
+ <i class="fab fa-instagram ig"></i>
+ <span class="sr-only">Instagram</span>
+ </a>
+ </div>
+ </div>
+ </section>
+ </main>
+ <footer class="site-footer">
+ <div class="container footer-grid">
+ <div>
+ <a class="brand small" href="#">
+ <span class="brand-mark" aria-hidden="true">✚</span>
+ <span class="brand-name">Eye Monitoring</span>
+ </a>
+ <p class="muted-text">© <span id="year"></span> Eye Monitoring. Semua hak dilindungi.</p>
+ </div> 
+ </div>
+ </footer>
+ <script src="script.js"></script>
+ </body>
+ </html>
